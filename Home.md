@@ -1,3 +1,3 @@
 Welcome to the html-portfolio wiki!
 
-[design](cats.com)
+[design](https://github.com/rorepopo/html-portfolio/wiki/design)
